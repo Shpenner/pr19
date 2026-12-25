@@ -13,12 +13,14 @@ namespace pr19.Elements
 
             if (item != null)
             {
-                if (File.Exists(Directory.GetCurrentDirectory() + "/Images/Items/" + item.src))
-                    image.Source = new BitmapImage(new Uri(Directory.GetCurrentDirectory()
-                        + "/Images/Items/" + item.src));
-                else
-                    image.Source = new BitmapImage(new Uri(System.IO.Directory.GetCurrentDirectory()
-                        + "/Images/Items/placeholder.png"));
+                try
+                {
+                    image.Source = new BitmapImage(new Uri("pack://application:,,,/pr19;component/Image/" + item.src));
+                }
+                catch (IOException)
+                {
+                    image.Source = new BitmapImage(new Uri("pack://application:,,,/pr19;component/Image/placeholder.png"));
+                }
 
                 price.Content = item.price;
                 name.Content = item.name;

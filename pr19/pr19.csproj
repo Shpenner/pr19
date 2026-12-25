@@ -115,6 +115,11 @@
   </ItemGroup>
   <ItemGroup>
     <Resource Include="Image\shkaf.jpg" />
+    <Resource Include="Image\bed.jpg" />
+    <Resource Include="Image\sofa.jpg" />
+    <Resource Include="Image\table.jpg" />
+    <Resource Include="Image\chair.jpg" />
+    <Resource Include="Image\placeholder.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

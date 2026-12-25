@@ -1,0 +1,5 @@
+Учебные изображения товаров: DummyJSON (https://dummyjson.com/products/category/furniture).
+Кровать: https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp
+Диван: https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp
+Тумбочка: https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp
+Стул: https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp
